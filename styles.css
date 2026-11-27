@@ -66,7 +66,7 @@ h1,h2,.service-title{font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .services{min-height:670px;background:#fafafa;padding:84px 0 70px;overflow:hidden}
 .services .section-heading h2{max-width:780px}
 .carousel{height:390px;max-width:1350px;margin:36px auto 0;position:relative;display:flex;align-items:center;justify-content:center}
-.carousel-track{height:100%;width:100%;position:relative;display:flex;justify-content:center;align-items:center}
+.carousel-track{height:100%;width:100%;position:relative;z-index:1;display:flex;justify-content:center;align-items:center}
 .service-card{position:absolute;left:50%;top:50%;width:min(44vw,580px);aspect-ratio:1.5;border:0;padding:0;background:transparent;text-align:initial;border-radius:20px;overflow:hidden;transform:translate(-50%,-50%) scale(.76);opacity:.36;transition:transform .6s cubic-bezier(.22,.75,.25,1),opacity .5s,left .6s;cursor:pointer;box-shadow:0 14px 38px rgba(25,48,36,.11)}
 .service-card img{height:100%;width:100%;object-fit:cover;display:block}
 .service-card::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72))}
@@ -80,7 +80,7 @@ h1,h2,.service-title{font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .carousel-arrow img{display:block;width:22px;height:22px;filter:brightness(0) invert(1)}
 .carousel-arrow.previous{left:calc(50% - min(22vw,290px) - 23px)}
 .carousel-arrow.next{right:calc(50% - min(22vw,290px) - 23px)}
-.carousel-dots{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.carousel-dots{position:absolute;z-index:10;bottom:-24px;left:50%;transform:translateX(-50%);display:flex;gap:8px;padding:7px 10px;border-radius:999px;background:rgba(250,250,250,.94);box-shadow:0 5px 16px rgba(25,48,36,.08)}
 .carousel-dot{border:0;padding:0;width:7px;height:7px;border-radius:10px;background:#cbd6ce;transition:width .2s,background .2s}
 .carousel-dot[aria-current="true"]{width:24px;background:#155b36}
 .reassurance{min-height:235px;padding:43px 20px 38px;background:#0b3d2a;color:#fff;text-align:center}
@@ -192,7 +192,7 @@ h1,h2,.service-title{font-family:var(--serif);font-weight:400;letter-spacing:-.0
  .carousel-arrow.previous{left:calc(50% - 68px)}
  .carousel-arrow.next{right:calc(50% - 68px)}
  .carousel-arrow img{width:19px;height:19px}
- .carousel-dots{bottom:0}
+ .carousel-dots{bottom:-18px}
  .reassurance{min-height:0;padding:37px 22px 36px}
  .reassurance h2{font-size:27px;line-height:1.25;margin-bottom:14px}
  .reassurance p{font-size:12px;max-width:390px;margin:0 auto 20px}
